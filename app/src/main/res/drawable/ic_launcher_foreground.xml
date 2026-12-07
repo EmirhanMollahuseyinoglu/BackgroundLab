@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uygulama ikonunun ön yüzü: saat (zamanlanan arka plan işleri) + ay (Doze / uyku modu).
+     Sistem ikonu daire, kare gibi şekillerle kestiği için çizimler ortadaki 66dp'lik
+     güvenli alanın içinde duruyor. Tek renk olduğu için Android 13+ temalı ikon
+     (monochrome) olarak da kullanılabiliyor. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Saatin dış çemberi -->
+    <path
+        android:pathData="M28,62 A18,18 0 1,1 64,62 A18,18 0 1,1 28,62 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6" />
+
+    <!-- Akrep ve yelkovan -->
+    <path
+        android:pathData="M46,52 L46,62 L53,67"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Hilal (ay) -->
+    <path
+        android:pathData="M67.69,29.3 A9,9 0 1,0 78.7,40.31 A8,8 0 0,1 67.69,29.3 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>

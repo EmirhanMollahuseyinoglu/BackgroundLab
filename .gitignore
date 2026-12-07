@@ -1,0 +1,18 @@
+*.iml
+.gradle
+/local.properties
+# Android Studio ayarlari kisiye ozel, repoya eklenmiyor (proje acilinca yeniden olusur)
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Battery Historian bugreport dosyaları büyük, repoya eklenmiyor
+docs/test-results/*.zip
+# Kotlin derleyicisinin gecici dosyalari
+.kotlin
+# GitHub'a yukleme icin hazirlanan zip dosyasi
+/BackgroundLab_*.zip

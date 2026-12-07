@@ -1,0 +1,5 @@
+11-22 20:10:48.902 25752 25772 I TestRunner: started: retryWorker_ilkDenemede_retryDoner(com.iku.backgroundlab.WorkerTest)
+11-22 20:10:48.908 25752 25772 D WM-ForceStopRunnable: The default process name was not specified.
+11-22 20:10:48.908 25752 25772 D WM-ForceStopRunnable: Performing cleanup operations.
+11-22 20:10:48.919 25752 25772 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+11-22 20:10:48.943 25752 25772 I TestRunner: finished: retryWorker_ilkDenemede_retryDoner(com.iku.backgroundlab.WorkerTest)

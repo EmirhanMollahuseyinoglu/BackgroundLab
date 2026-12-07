@@ -1,0 +1,24 @@
+Doze testi - 20261122_232340 
+ 
+--- adb shell dumpsys battery unplug 
+--- adb shell dumpsys deviceidle force-idle 
+Now forced in to deep idle mode
+--- Doze durumu (IDLE olmali) 
+IDLE
+ 
+--- DOZE ICINDE calisan gorevler 
+--------- beginning of main
+11-22 20:24:36.275 D/DozeTest(26961): AlarmManager | test=Doze | hedef=20:24:36 | calisti=20:24:36 | gecikme=0 sn | cihaz=Doze
+11-22 20:24:36.279 D/DozeTest(26961): WorkManager | test=Doze | hedef=20:24:36 | calisti=20:24:36 | gecikme=0 sn | cihaz=Doze
+ 
+--- adb shell dumpsys deviceidle unforce 
+Light state: OVERRIDE, deep state: IDLE
+mForceModeManagerQuickDozeRequest: false
+mForceModeManagerOffBodyState: false
+--- adb shell dumpsys battery reset 
+ 
+--- TUM gorevler (Doze'dan ciktiktan sonra calisanlar dahil) 
+--------- beginning of main
+11-22 20:24:36.275 D/DozeTest(26961): AlarmManager | test=Doze | hedef=20:24:36 | calisti=20:24:36 | gecikme=0 sn | cihaz=Doze
+11-22 20:24:36.279 D/DozeTest(26961): WorkManager | test=Doze | hedef=20:24:36 | calisti=20:24:36 | gecikme=0 sn | cihaz=Doze
+11-22 20:26:13.147 D/DozeTest(26961): JobScheduler | test=Doze | hedef=20:24:36 | calisti=20:26:13 | gecikme=96 sn | cihaz=Ekran açık

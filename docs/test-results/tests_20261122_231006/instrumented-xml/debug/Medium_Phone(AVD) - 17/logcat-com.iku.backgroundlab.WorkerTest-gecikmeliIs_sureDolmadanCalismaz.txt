@@ -1,0 +1,16 @@
+11-22 20:10:48.945 25752 25772 I TestRunner: started: gecikmeliIs_sureDolmadanCalismaz(com.iku.backgroundlab.WorkerTest)
+11-22 20:10:48.947 25752 25772 D WM-ForceStopRunnable: The default process name was not specified.
+11-22 20:10:48.947 25752 25772 D WM-ForceStopRunnable: Performing cleanup operations.
+11-22 20:10:48.956 25752 25772 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+11-22 20:10:48.969 18359 18359 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS
+11-22 20:10:48.990 25752 25772 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+11-22 20:10:48.992 25752 25772 I u.backgroundlab: hiddenapi: Accessing hidden method Landroid/database/sqlite/SQLiteDatabase;->getThreadSession()Landroid/database/sqlite/SQLiteSession; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase; (domain=app, TargetSdkVersion=36) using reflection: allowed
+11-22 20:10:48.992 25752 25772 I u.backgroundlab: hiddenapi: Accessing hidden method Landroid/database/sqlite/SQLiteSession;->beginTransaction(ILandroid/database/sqlite/SQLiteTransactionListener;ILandroid/os/CancellationSignal;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase; (domain=app, TargetSdkVersion=36) using reflection: allowed
+11-22 20:10:49.005 25752 25772 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=c5d9c0fb-696f-459d-8fba-7d8f2a5fd0b2, generation=0)
+11-22 20:10:49.010 25752 25772 D WM-WorkerWrapper: Starting work for com.iku.backgroundlab.work.TestWorker
+11-22 20:10:49.011 25752 25772 D TestWorker: Test işi çalıştı
+11-22 20:10:49.015 25752 25772 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=c5d9c0fb-696f-459d-8fba-7d8f2a5fd0b2, class=com.iku.backgroundlab.work.TestWorker, tags={ com.iku.backgroundlab.work.TestWorker } ]
+11-22 20:10:49.016 25752 25772 D WM-Processor: Processor c5d9c0fb-696f-459d-8fba-7d8f2a5fd0b2 executed; reschedule = false
+11-22 20:10:49.020 25752 25772 D WM-StopWorkRunnable: StopWorkRunnable for c5d9c0fb-696f-459d-8fba-7d8f2a5fd0b2; Processor.stopWork = false, reason: -512
+11-22 20:10:49.023 25752 25772 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver disabled
+11-22 20:10:49.024 25752 25772 I TestRunner: finished: gecikmeliIs_sureDolmadanCalismaz(com.iku.backgroundlab.WorkerTest)

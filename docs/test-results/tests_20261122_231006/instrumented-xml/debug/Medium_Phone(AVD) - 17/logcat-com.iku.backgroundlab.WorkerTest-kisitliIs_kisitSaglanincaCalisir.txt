@@ -1,0 +1,15 @@
+11-22 20:10:49.045 25752 25772 I TestRunner: started: kisitliIs_kisitSaglanincaCalisir(com.iku.backgroundlab.WorkerTest)
+11-22 20:10:49.047 25752 25772 D WM-ForceStopRunnable: The default process name was not specified.
+11-22 20:10:49.047 25752 25772 D WM-ForceStopRunnable: Performing cleanup operations.
+11-22 20:10:49.057  1049 18367 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+11-22 20:10:49.059 25752 25772 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+11-22 20:10:49.062  1049 18367 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+11-22 20:10:49.073 25752 25772 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+11-22 20:10:49.078 25752 25772 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=7979f4ac-0c04-491f-a94d-46236d7eeba5, generation=0)
+11-22 20:10:49.081 25752 25772 D WM-WorkerWrapper: Starting work for com.iku.backgroundlab.work.TestWorker
+11-22 20:10:49.081 25752 25772 D TestWorker: Test işi çalıştı
+11-22 20:10:49.084 25752 25772 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=7979f4ac-0c04-491f-a94d-46236d7eeba5, class=com.iku.backgroundlab.work.TestWorker, tags={ com.iku.backgroundlab.work.TestWorker } ]
+11-22 20:10:49.086 25752 25772 D WM-Processor: Processor 7979f4ac-0c04-491f-a94d-46236d7eeba5 executed; reschedule = false
+11-22 20:10:49.089 25752 25772 D WM-StopWorkRunnable: StopWorkRunnable for 7979f4ac-0c04-491f-a94d-46236d7eeba5; Processor.stopWork = false, reason: -512
+11-22 20:10:49.091 25752 25772 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver disabled
+11-22 20:10:49.092 25752 25772 I TestRunner: finished: kisitliIs_kisitSaglanincaCalisir(com.iku.backgroundlab.WorkerTest)

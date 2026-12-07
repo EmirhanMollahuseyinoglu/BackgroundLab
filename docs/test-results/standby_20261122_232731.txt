@@ -1,0 +1,25 @@
+App Standby testi - 20261122_232731 
+ 
+--- adb shell dumpsys battery unplug 
+--- adb shell am set-inactive com.iku.backgroundlab true 
+--- adb shell am get-inactive com.iku.backgroundlab (Idle=true olmali) 
+Idle=true
+--- adb shell am get-standby-bucket com.iku.backgroundlab 
+40
+ 
+--- STANDBY ICINDE calisan gorevler 
+--------- beginning of main
+11-22 20:28:26.859 D/DozeTest(26961): AlarmManager | test=Standby | hedef=20:28:26 | calisti=20:28:26 | gecikme=0 sn | cihaz=Ekran açık
+11-22 20:28:26.870 D/DozeTest(26961): WorkManager | test=Standby | hedef=20:28:26 | calisti=20:28:26 | gecikme=0 sn | cihaz=Ekran açık
+11-22 20:28:26.889 D/DozeTest(26961): JobScheduler | test=Standby | hedef=20:28:26 | calisti=20:28:26 | gecikme=0 sn | cihaz=Ekran açık
+ 
+--- adb shell am set-inactive com.iku.backgroundlab false 
+--- adb shell am get-inactive com.iku.backgroundlab (Idle=false olmali) 
+Idle=false
+--- adb shell dumpsys battery reset 
+ 
+--- TUM gorevler (Standby'dan ciktiktan sonra calisanlar dahil) 
+--------- beginning of main
+11-22 20:28:26.859 D/DozeTest(26961): AlarmManager | test=Standby | hedef=20:28:26 | calisti=20:28:26 | gecikme=0 sn | cihaz=Ekran açık
+11-22 20:28:26.870 D/DozeTest(26961): WorkManager | test=Standby | hedef=20:28:26 | calisti=20:28:26 | gecikme=0 sn | cihaz=Ekran açık
+11-22 20:28:26.889 D/DozeTest(26961): JobScheduler | test=Standby | hedef=20:28:26 | calisti=20:28:26 | gecikme=0 sn | cihaz=Ekran açık

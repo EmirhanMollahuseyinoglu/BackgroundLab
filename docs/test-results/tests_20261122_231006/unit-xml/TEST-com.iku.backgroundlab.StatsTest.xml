@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.iku.backgroundlab.StatsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-22T20:10:20.315Z" hostname="DESKTOP-BGVBEGP" time="0.01">
+  <properties/>
+  <testcase name="calculateMethodStats_enCokCalisanEnUstte" classname="com.iku.backgroundlab.StatsTest" time="0.008"/>
+  <testcase name="calculateMethodStats_yontemBasinaSayarVeToplar" classname="com.iku.backgroundlab.StatsTest" time="0.0"/>
+  <testcase name="delayStats_ortalamaGecikmeyiHesaplar" classname="com.iku.backgroundlab.StatsTest" time="0.001"/>
+  <testcase name="delayStats_hedefZamaniOlmayanKayitSayilmaz" classname="com.iku.backgroundlab.StatsTest" time="0.0"/>
+  <testcase name="calculateMethodStats_kayitYoksa_bosListe" classname="com.iku.backgroundlab.StatsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

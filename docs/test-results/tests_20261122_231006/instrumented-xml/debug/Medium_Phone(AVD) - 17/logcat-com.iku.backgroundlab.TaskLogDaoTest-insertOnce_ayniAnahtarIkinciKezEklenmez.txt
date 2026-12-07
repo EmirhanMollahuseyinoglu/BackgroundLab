@@ -1,0 +1,2 @@
+11-22 20:10:48.890 25752 25772 I TestRunner: started: insertOnce_ayniAnahtarIkinciKezEklenmez(com.iku.backgroundlab.TaskLogDaoTest)
+11-22 20:10:48.899 25752 25772 I TestRunner: finished: insertOnce_ayniAnahtarIkinciKezEklenmez(com.iku.backgroundlab.TaskLogDaoTest)

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="940" viewBox="0 0 700 940">
+<rect width="700" height="940" fill="#eee"/>
+<style>text{font-family:Arial,sans-serif;fill:#222} .small{font-size:15px}.row{font-size:17px}</style>
+<text x="30" y="35" font-size="21">W1 · Görev zamanlayıcı</text>
+<text x="30" y="62" class="small">BackgroundLab · Düşük detaylı UI eskizi · Umut</text>
+<rect x="110" y="90" width="480" height="720" rx="25" fill="white" stroke="#333" stroke-width="3"/>
+<text x="138" y="124" class="small">14:30                                     Wi-Fi  Pil</text>
+<text x="135" y="170" font-size="23">‹ Ana ekran · Görev zamanlayıcı</text>
+<path d="M130 188H570" stroke="#333"/>
+<rect x="130" y="205" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="231" class="row">Yöntem: [WorkManager v]</text>
+<rect x="130" y="253" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="279" class="row">Tür: [Tek sefer] [Periyodik]</text>
+<rect x="130" y="301" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="327" class="row">Tekrar: [15 dakika]</text>
+<rect x="130" y="349" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="375" class="row">Koşullar: [x] İnternet [ ] Şarj</text>
+<rect x="130" y="397" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="423" class="row">[ ] Pil düşük değil</text>
+<rect x="130" y="445" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="471" class="row">Hedef saat: [14:30]</text>
+<rect x="130" y="493" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="519" class="row">[ ] A → B iş zinciri</text>
+<rect x="130" y="541" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="567" class="row">[ İşi planla ]</text>
+<rect x="130" y="589" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="615" class="row">Durum: İnternet bekleniyor</text>
+<rect x="130" y="637" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="663" class="row">İş #12 • Deneme: 1</text>
+<rect x="130" y="685" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="711" class="row">[ Logları görüntüle ]</text>
+<text x="245" y="785" class="small">Ana ekran  |  Loglar</text>
+<text x="30" y="850" class="small">Alarm seçilince kısıtlar gizlenir.</text>
+<text x="30" y="879" class="small">Tam alarm erişimi yok: ayarlara yönlendir.</text>
+<text x="30" y="914" class="small">Yerleşim önerisidir; çalışan uygulama ekranı değildir.</text>
+</svg>

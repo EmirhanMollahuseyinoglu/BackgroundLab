@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="940" viewBox="0 0 700 940">
+<rect width="700" height="940" fill="#eee"/>
+<style>text{font-family:Arial,sans-serif;fill:#222} .small{font-size:15px}.row{font-size:17px}</style>
+<text x="30" y="35" font-size="21">W5 · Doze / Standby testi</text>
+<text x="30" y="62" class="small">BackgroundLab · Düşük detaylı UI eskizi · Umut</text>
+<rect x="110" y="90" width="480" height="720" rx="25" fill="white" stroke="#333" stroke-width="3"/>
+<text x="138" y="124" class="small">14:30                                     Wi-Fi  Pil</text>
+<text x="135" y="170" font-size="23">‹ Ana ekran · Doze / Standby testi</text>
+<path d="M130 188H570" stroke="#333"/>
+<rect x="130" y="205" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="231" class="row">Mod: [Doze v]</text>
+<rect x="130" y="253" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="279" class="row">1. Cihazı bilgisayara bağla</text>
+<rect x="130" y="301" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="327" class="row">2. Aşağıdaki adb adımını uygula</text>
+<rect x="130" y="349" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="375" class="row">dumpsys deviceidle force-idle</text>
+<rect x="130" y="397" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="423" class="row">Mod durumu: Doğrulanmadı</text>
+<rect x="130" y="445" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="471" class="row">Yöntemler: [x] WM [x] JS [x] Alarm</text>
+<rect x="130" y="493" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="519" class="row">[ Test işlerini planla ]</text>
+<rect x="130" y="541" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="567" class="row">Yöntem     Hedef    Gerçek</text>
+<rect x="130" y="589" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="615" class="row">WM         14:30    Bekliyor</text>
+<rect x="130" y="637" width="440" height="40" rx="3" fill="#fafafa" stroke="#bbb"/>
+<text x="142" y="663" class="row">Alarm      14:30    14:30:05</text>
+<rect x="130" y="685" width="440" height="40" rx="3" fill="#ddd" stroke="#bbb"/>
+<text x="142" y="711" class="row">[ Testi bitir / Geri alma adımları ]</text>
+<text x="245" y="785" class="small">Ana ekran  |  Loglar</text>
+<text x="30" y="850" class="small">Komutlar bilgisayarda adb shell ile çalışır.</text>
+<text x="30" y="879" class="small">Uygulama cihazı kendisi Doze moduna almaz.</text>
+<text x="30" y="914" class="small">Yerleşim önerisidir; çalışan uygulama ekranı değildir.</text>
+</svg>

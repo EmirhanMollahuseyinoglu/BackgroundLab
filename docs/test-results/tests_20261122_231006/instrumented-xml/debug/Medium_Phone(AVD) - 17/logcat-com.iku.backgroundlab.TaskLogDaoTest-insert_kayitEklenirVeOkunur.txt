@@ -1,0 +1,2 @@
+11-22 20:10:48.814 25752 25772 I TestRunner: started: insert_kayitEklenirVeOkunur(com.iku.backgroundlab.TaskLogDaoTest)
+11-22 20:10:48.845 25752 25772 I TestRunner: finished: insert_kayitEklenirVeOkunur(com.iku.backgroundlab.TaskLogDaoTest)

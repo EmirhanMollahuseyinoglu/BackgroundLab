@@ -1,0 +1,304 @@
+Statistics since last charge:
+  System starts: 0, currently on battery: true
+  Estimated battery capacity: 3000 mAh
+  Last learned battery capacity: 3000 mAh
+  Min learned battery capacity: 3000 mAh
+  Max learned battery capacity: 3000 mAh
+  Time on battery: 15m 58s 319ms (100.0%) realtime, 15m 58s 319ms (100.0%) uptime
+  Time on battery screen off: 8m 30s 53ms (53.2%) realtime, 8m 30s 53ms (53.2%) uptime
+  Time on battery screen doze: 0ms (0.0%)
+  Total run time: 15m 58s 358ms realtime, 15m 58s 358ms uptime
+  Discharge: 0 mAh
+  Screen off discharge: 0 mAh
+  Screen doze discharge: 0 mAh
+  Screen on discharge: 0 mAh
+  Device light doze discharge: 0 mAh
+  Device deep doze discharge: 0 mAh
+  Start clock time: 2026-11-22-20-31-03
+  Screen on: 7m 28s 266ms (46.8%) 6x, Interactive: 7m 23s 697ms (46.3%)
+  Screen brightnesses:
+    dark 34ms (0.0%)
+    medium 7m 28s 232ms (100.0%)
+  Connectivity changes: 30
+  Total partial wakelock time: 4m 6s 173ms
+
+  CONNECTIVITY POWER SUMMARY START
+  Logging duration for connectivity statistics: 15m 58s 319ms 
+  Cellular Statistics:
+     Cellular kernel active time: 30s 494ms (3.2%)
+     Cellular Sleep time:  210ms (0.0%)
+     Cellular Idle time:   56ms (0.0%)
+     Cellular Rx time:     36ms (0.0%)
+     Cellular Tx time:     
+       less than 0dBm:  4ms (0.0%)
+       0dBm to 8dBm:  12ms (0.0%)
+       8dBm to 15dBm:  24ms (0.0%)
+       15dBm to 20dBm:  32ms (0.0%)
+       above 20dBm:  36ms (0.0%)
+     Active Cellular Radio Access Technology Breakdown:
+       NR:
+         Unknown frequency:
+           Signal Strength Time:
+             poor:     18s 273ms (59.9%)
+             moderate: 2s 22ms (6.6%)
+             great:    10s 199ms (33.4%)
+           Tx Time:
+             poor:     6ms (0.0%)
+             moderate: 6ms (0.0%)
+             great:    9ms (0.0%)
+           Rx Time: 18ms (0.1%)
+     Cellular data received: 360B
+     Cellular data sent: 0B
+     Cellular packets received: 3
+     Cellular packets sent: 0
+     Cellular Radio Access Technology:
+       nr 15m 58s 319ms (100.0%) 
+     Cellular Rx signal strength (RSRP):
+       poor (-128dBm to -118dBm):  3m 30s 8ms (21.9%) 
+       moderate (-118dBm to -108dBm):  2m 19s 993ms (14.6%) 
+       good (-108dBm to -98dBm):  3m 41s 76ms (23.1%) 
+       great (greater than -98dBm):  6m 27s 242ms (40.4%) 
+  Wifi Statistics:
+     Wifi kernel active time: 3m 33s 216ms (22.2%)
+     WiFi Scan time:  0ms (0.0%)
+     WiFi Sleep time:  15m 58s 320ms (100.0%)
+     WiFi Idle time:   0ms (0.0%)
+     WiFi Rx time:     0ms (0.0%)
+     WiFi Tx time:     0ms (0.0%)
+     Wifi data received: 80.77KB
+     Wifi data sent: 75.59KB
+     Wifi packets received: 221
+     Wifi packets sent: 186
+     Wifi states:
+       sta 15m 58s 319ms (100.0%) 
+     Wifi supplicant states:
+       completed 15m 58s 319ms (100.0%) 
+     Wifi Rx signal strength (RSSI):
+         great (greater than -55dBm): 15m 58s 319ms (100.0%) 
+  GPS Statistics:
+     GPS signal quality (Top 4 Average CN0):
+      poor (less than 20 dBHz): 0ms (0.0%) 
+      good (greater than 20 dBHz): 0ms (0.0%) 
+  CONNECTIVITY POWER SUMMARY END
+
+  Bluetooth total received: 0B, sent: 0B
+  Bluetooth scan time: 7m 27s 688ms 
+     Bluetooth Idle time:   0ms (0.0%)
+     Bluetooth Rx time:     0ms (0.0%)
+     Bluetooth Tx time:     0ms (0.0%)
+
+  Device battery use since last full charge
+    Amount discharged (lower bound): 0
+    Amount discharged (upper bound): 0
+    Amount discharged while screen on: 0
+    Amount discharged while screen off: 0
+    Amount discharged while screen doze: 0
+
+  PowerStatsStoreSize: 88KB, BatteryStatsFileSize: 42KB, BatteryStatsCheckinFileSize: 0, BatteryStatsDailyFileSize: 7550
+  Estimated power use (mAh):
+    Capacity: 3000, Computed drain: 0, actual drain: 0
+    Global
+    screen: 0.0161 apps: 0.0161
+    audio: 0.00676 apps: 0.00676 duration: 4m 3s 514ms 
+    sensors: 0.0603 apps: 0.0603
+    GPU: 0.00108 apps: 0
+      (on battery, screen on)
+      screen: 0.0161 apps: 0.0161
+      audio: 0.000824 apps: 0.000821 duration: 29s 666ms 
+      sensors: 0.0595 apps: 0.0595
+      GPU: 0.000565 apps: 0
+      (on battery, screen off/doze)
+      audio: 0.00594 apps: 0.00594 duration: 3m 33s 848ms 
+      sensors: 0.000785 apps: 0.000784
+      GPU: 0.000485 apps: 0
+      (not on battery, screen on)
+      GPU: 0.0000310 apps: 0
+  UID 1000: 0.0577 bg: 0.0577
+      audio=0.0000330 (1s 133ms) audio:bg=0.0000330 (1s 133ms) sensors=0.0577 sensors:bg=0.0577
+      (on battery, screen on) audio=0.0000330 (1s 133ms) audio:bg=0.0000330 (1s 133ms) sensors=0.0577 sensors:bg=0.0577
+  UID u0a230: 0.0204 fg: 0.000552 (56s 794ms) bg: 0 (75ms) fgs: 0.00589 (3m 48s 56ms) cached: 0 (5m 43s 750ms)
+      screen=0.0139 audio=0.00644 (3m 52s 15ms) audio:fg=0.000552 (18s 714ms) audio:fgs=0.00589 (3m 33s 301ms)
+      (on battery, screen on) screen=0.0139 audio=0.000764 (25s 921ms) audio:fg=0.000552 (18s 714ms) audio:fgs=0.000212 (7s 207ms)
+      (on battery, screen off/doze) audio=0.00568 (3m 26s 94ms) audio:fgs=0.00568 (3m 26s 94ms)
+  UID u0a186: 0.00249 fg: 0.0000290 (1m 14s 922ms) bg: 0.000129 fgs: 0.000219 (9m 16s 979ms)
+      screen=0.00211 sensors=0.000377 sensors:fg=0.0000290 sensors:bg=0.000129 sensors:fgs=0.000219
+      (on battery, screen on) screen=0.00211 sensors=0.000176 sensors:fg=0.0000290 sensors:bg=0.000129 sensors:fgs=0.0000180
+      (on battery, screen off/doze) sensors=0.000201 sensors:fgs=0.000201
+  UID u0a214: 0.00159 bg: 0.00159
+      sensors=0.00159 sensors:bg=0.00159
+      (on battery, screen on) sensors=0.00159 sensors:bg=0.00159
+  UID u0a198: 0.000912 fg: 0.0000710 (1m 18s 513ms) bg: 0.000299 fgs: 0.000542 (8m 22s 614ms)
+      audio=0.000285 (10s 364ms) audio:fg=0.0000270 (965ms) audio:bg=0.0000490 (1s 787ms) audio:fgs=0.000209 (7s 612ms) sensors=0.000627 sensors:fg=0.0000440 sensors:bg=0.000250 sensors:fgs=0.000333
+      (on battery, screen on) audio=0.0000240 (832ms) audio:fg=0.0000240 (832ms) sensors=0.0000440 sensors:fg=0.0000440
+      (on battery, screen off/doze) audio=0.000261 (9s 532ms) audio:fg=0.00000300 (133ms) audio:bg=0.0000490 (1s 787ms) audio:fgs=0.000209 (7s 612ms) sensors=0.000583 sensors:bg=0.000250 sensors:fgs=0.000333
+
+  Resource Power Manager Stats
+    CPU.Idle: 3s 0ms realtime (196 times)
+    Display.On: 3s 0ms realtime (196 times)
+    Display.Off: 3s 0ms realtime (196 times)
+    CPU.Active: 3s 0ms realtime (196 times)
+
+  CPU scaling:  policy0: 1 2 policy1: 1 2 policy2: 1 2 policy3: 1 2
+
+  1000:
+    Mobile network: 360B received, 0B sent (packets 3 received, 0 sent)
+    Mobile radio active: 10s 80ms (33.1%) 2x @ 3360 mspp
+       Cellular Sleep time:  0ms (0.0%)
+       Cellular Idle time:   0ms (0.0%)
+       Cellular Rx time:     9ms (0.0%)
+       Cellular Tx time:     0ms (0.0%)
+    Wi-Fi network: 1.48KB received, 0B sent (packets 19 received, 0 sent)
+    User activity: 7 other, 6 button, 161 touch
+    Wake lock ActivityManager-Sleep: 159ms partial (0 times) max=39 actual=198, 198ms background partial (0 times) max=39 realtime
+    Wake lock WifiSuspend: 4ms partial (4 times) max=2 actual=6, 6ms background partial (4 times) max=2 realtime
+    Wake lock *alarm*: 18ms partial (6 times) max=12 actual=44, 44ms background partial (6 times) max=12 realtime
+    Wake lock PhoneWindowManager.mPowerKeyWakeLock: 19ms partial (6 times) max=6 actual=23, 23ms background partial (6 times) max=6 realtime
+    Wake lock AudioMix realtime
+    Wake lock *job*r/android/com.android.server.notification.NotificationHistoryJobService: 2ms partial (1 times) max=8 actual=8, 8ms background partial (1 times) max=8 realtime
+    Wake lock *telephony-radio*: 1ms partial (2 times) max=1 actual=2, 2ms background partial (2 times) max=1 realtime
+    TOTAL wake: 203ms blamed partial, 277ms actual partial, 277ms actual background partial realtime
+    Job android/com.android.server.notification.NotificationHistoryJobService: 1ms realtime (1 times), 1ms background (1 times)
+    Job Completions android/com.android.server.notification.NotificationHistoryJobService: successful_finish(1x)
+    Sensor 0: 7m 27s 748ms blamed realtime, 7m 28s 32ms realtime (6 times), 7m 28s 32ms background (6 times)
+    Total cpu time: u=5s 307ms s=1m 9s 26ms 
+    Proc android.hardware.sensors-service.multihal:
+      CPU: 330ms usr + 17s 640ms krn ; 0ms fg
+    Proc servicemanager:
+      CPU: 10ms usr + 100ms krn ; 0ms fg
+    Proc com.android.settings:
+      CPU: 10ms usr + 20ms krn ; 0ms fg
+    Proc android.hardware.health-service.example:
+      CPU: 0ms usr + 50ms krn ; 0ms fg
+    Proc android.hardware.biometrics.fingerprint-service.ranchu:
+      CPU: 10ms usr + 450ms krn ; 0ms fg
+    Proc android.hardware.graphics.allocator-service.ranchu:
+      CPU: 10ms usr + 3s 140ms krn ; 0ms fg
+    Proc surfaceflinger:
+      CPU: 440ms usr + 17s 150ms krn ; 0ms fg
+    Proc android.system.suspend-service:
+      CPU: 10ms usr + 110ms krn ; 0ms fg
+    Proc system:
+      CPU: 5s 190ms usr + 19s 80ms krn ; 0ms fg
+    Proc hwservicemanager:
+      CPU: 10ms usr + 10ms krn ; 0ms fg
+    Proc android.hardware.graphics.composer3-service.ranchu:
+      CPU: 130ms usr + 18s 880ms krn ; 0ms fg
+    Apk android:
+      Wakeup alarm *walarm*:com.android.server.audio.action.CHECK_MUSIC_ACTIVE: 1 times
+      Service com.android.server.notification.NotificationHistoryJobService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 1
+  u0a230:
+    Wake lock *alarm*: 52ms partial (8 times) max=20 actual=101, 87ms background partial (6 times) max=20 realtime
+    Wake lock *job*r/#RetryWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService realtime
+    Wake lock AudioMix: 1m 50s 72ms partial (0 times) max=220350 actual=220350 realtime
+    Wake lock ExoPlayer:WakeLockManager: 1m 50s 72ms partial (0 times) max=220350 actual=220350 realtime
+    Wake lock *job*r/com.iku.backgroundlab/.job.TestJobService realtime
+    Wake lock *launch* realtime
+    Wake lock *job*r/#TestWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService realtime
+    Wake lock NotificationManagerService:post:com.iku.backgroundlab: 1s 282ms partial (5 times) max=267 actual=1313, 1s 313ms background partial (5 times) max=267 realtime
+    TOTAL wake: 3m 41s 478ms blamed partial, 3m 41s 706ms actual partial, 1s 356ms actual background partial realtime
+    Job #TestWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: 149ms realtime (5 times)
+    Job #RetryWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: 55ms realtime (2 times)
+    Job com.iku.backgroundlab/.job.TestJobService: 21ms realtime (5 times)
+    Job Completions #TestWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: successful_finish(5x)
+    Job Completions #RetryWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: successful_finish(2x)
+    Job Completions com.iku.backgroundlab/.job.TestJobService: successful_finish(5x)
+    Foreground activities: 15m 58s 319ms realtime (0 times) (running)
+    Foreground services: 3m 48s 45ms realtime (1 times)
+    Top for: 6m 26s 430ms 
+    Fg Service for: 3m 48s 45ms 
+    Background for: 72ms 
+    Cached for: 5m 43s 772ms 
+    Total running: 15m 58s 319ms 
+    Total cpu time: u=6s 368ms s=21s 183ms 
+    Proc *wakelock*:
+      CPU: 2s 502ms usr + 13s 192ms krn ; 0ms fg
+    Proc com.iku.backgroundlab:
+      CPU: 5s 40ms usr + 9s 650ms krn ; 13s 630ms fg
+    Apk com.iku.backgroundlab:
+      Wakeup alarm *walarm*:com.iku.backgroundlab/.alarm.AlarmReceiver: 5 times
+      Service androidx.work.impl.background.systemjob.SystemJobService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 7
+      Service com.iku.backgroundlab.service.MusicService:
+        Created for: 15m 57s 604ms uptime
+        Starts: 1, launches: 1
+      Service com.iku.backgroundlab.job.TestJobService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 5
+
+Per process state tracking available: false
+Total cpu time reads: 0
+Batching Duration (min): 263
+All UID cpu time reads since the later of device start or stats reset: 40
+UIDs removed since the later of device start or stats reset: 0
+Currently mapped isolated uids:
+  1037->1000 (ref count = 1)
+  90000->10168 (ref count = 1)
+  90001->10168 (ref count = 1)
+  90002->10168 (ref count = 1)
+  90003->10168 (ref count = 1)
+  90004->10168 (ref count = 1)
+  90005->10168 (ref count = 1)
+  90006->10168 (ref count = 1)
+  90007->10168 (ref count = 1)
+  90008->10168 (ref count = 1)
+  90009->10168 (ref count = 1)
+  99000->10145 (ref count = 1)
+  99001->10145 (ref count = 1)
+  99002->10145 (ref count = 1)
+  99003->10145 (ref count = 1)
+  99004->10145 (ref count = 1)
+  99005->10214 (ref count = 1)
+  99006->10214 (ref count = 1)
+  99007->10214 (ref count = 1)
+  99008->10145 (ref count = 1)
+
+BatteryStats constants:
+    track_cpu_active_cluster_time=true
+    kernel_uid_readers_throttle_time=1000
+    external_stats_collection_rate_limit_ms=600000
+    battery_level_collection_delay_ms=300000
+    procstate_change_collection_delay_ms=60000
+    max_history_size=4194304
+    max_history_buffer_kb=128
+    battery_charged_delay_ms=900000
+    battery_charging_enforce_level=90
+    per_uid_modem_power_model=modem_activity_info_rx_tx
+    phone_on_external_stats_collection=true
+    reset_while_plugged_in_minimum_duration_hours=47
+
+CPU power brackets; cluster/freq in MHz(avg current in mA):
+    0: 0/0(0.0), 0/0(0.0), 1/0(0.0), 1/0(0.0), 2/0(0.0), 2/0(0.0), 3/0(0.0), 3/0(0.0)
+x86_cpu_energy_attribution enabled: true
+
+CPU wakeup stats:
+  Config:
+    wakeup_stats_retention_ms=+1d0h0m0s0ms
+    wakeup_matching_window_ms=+1s0ms
+    waking_activity_retention_ms=+5m0s0ms
+  
+  Irq device map:
+    Loaded from xml resource: 0x117000d
+    Map:
+      rtc0: [Alarm]
+  
+  Recent waking activity:
+    Subsystem Alarm:
+      -2m56s526ms: u0a214 [BFGS], 
+      -3m4s158ms: 1000 [PER ], 
+      -4m24s485ms: u0a230 [LAST], 
+      -5m40s49ms: u0a230 [LAST], 
+      -7m11s403ms: u0a230 [LAST], 
+    Subsystem Sensor:
+      -18s478ms: u0a198 [PERU], 
+      -4m21s608ms: u0a198 [PERU], 
+  
+  Current proc-state map (73):
+    1000:PER , 1001:PER , 1002:PER , 1037:NONE, 1068:PER , 1073:PER , 2000:NONE, u0a105:CEM , u0a108:CEM , u0a110:NONE, u0a111:NONE, u0a113:NONE, u0a121:CEM , u0a123:NONE, u0a125:NONE, u0a129:CEM , u0a133:NONE, u0a144:CEM , u0a145:BFGS, u0a146:CEM , u0a147:NONE, u0a148:NONE, u0a149:CEM , u0a150:CEM , u0a151:BFGS, u0a154:CEM , u0a155:CAC , u0a156:CEM , u0a157:BFGS, u0a159:CEM , u0a160:CEM , u0a164:NONE, u0a168:CEM , u0a172:CEM , u0a174:NONE, u0a178:CEM , u0a181:CEM , u0a184:IMPB, u0a186:BFGS, u0a193:CEM , u0a194:FGS , u0a198:PERU, u0a201:CEM , u0a208:CEM , u0a209:BFGS, u0a214:BFGS, u0a215:CEM , u0a218:PER , u0a220:CEM , u0a221:NONE, u0a222:NONE, u0a225:BFGS, u0a227:NONE, u0a230:TOP , u0ai0:NONE, u0ai1:NONE, u0ai2:NONE, u0ai3:NONE, u0ai4:NONE, u0ai5:NONE, u0ai6:NONE, u0ai7:NONE, u0ai8:NONE, u0ai9:NONE, u0ai9000:NONE, u0i1:NONE, u0i2:NONE, u0i3:NONE, u0i4:NONE, u0i5:NONE, u0i6:NONE, u0i7:NONE, u0i8:NONE
+  
+  Wakeup events:
+  Attribution stats:
+    Total: 0
+

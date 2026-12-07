@@ -1,0 +1,6 @@
+11-22 20:10:49.025 25752 25772 I TestRunner: started: idempotentWorker_anahtarYoksa_failureDoner(com.iku.backgroundlab.WorkerTest)
+11-22 20:10:49.027 25752 25772 D WM-ForceStopRunnable: The default process name was not specified.
+11-22 20:10:49.027 25752 25772 D WM-ForceStopRunnable: Performing cleanup operations.
+11-22 20:10:49.035 25752 25772 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
+11-22 20:10:49.040   708   879 E WifiDataStall: Ignore this poll. newStats: null txLinkSpeedMbps: 1 rxLinkSpeedMbps: 2 rssi: -50 connectionCapabilities: com.android.server.wifi.WifiNative$ConnectionCapabilities@8008a19
+11-22 20:10:49.043 25752 25772 I TestRunner: finished: idempotentWorker_anahtarYoksa_failureDoner(com.iku.backgroundlab.WorkerTest)

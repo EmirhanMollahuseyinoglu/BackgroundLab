@@ -1,0 +1,27 @@
+    Wake lock ActivityManager-Sleep: 159ms partial (0 times) max=39 actual=198, 198ms background partial (0 times) max=39 realtime
+    Wake lock WifiSuspend: 4ms partial (4 times) max=2 actual=6, 6ms background partial (4 times) max=2 realtime
+    Wake lock *alarm*: 18ms partial (6 times) max=12 actual=44, 44ms background partial (6 times) max=12 realtime
+    Wake lock PhoneWindowManager.mPowerKeyWakeLock: 19ms partial (6 times) max=6 actual=23, 23ms background partial (6 times) max=6 realtime
+    Wake lock AudioMix realtime
+    Wake lock *job*r/android/com.android.server.notification.NotificationHistoryJobService: 2ms partial (1 times) max=8 actual=8, 8ms background partial (1 times) max=8 realtime
+    Wake lock *telephony-radio*: 1ms partial (2 times) max=1 actual=2, 2ms background partial (2 times) max=1 realtime
+    Job android/com.android.server.notification.NotificationHistoryJobService: 1ms realtime (1 times), 1ms background (1 times)
+    Job Completions android/com.android.server.notification.NotificationHistoryJobService: successful_finish(1x)
+      Wakeup alarm *walarm*:com.android.server.audio.action.CHECK_MUSIC_ACTIVE: 1 times
+    Wake lock *alarm*: 52ms partial (8 times) max=20 actual=101, 87ms background partial (6 times) max=20 realtime
+    Wake lock *job*r/#RetryWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService realtime
+    Wake lock AudioMix: 1m 50s 72ms partial (0 times) max=220350 actual=220350 realtime
+    Wake lock ExoPlayer:WakeLockManager: 1m 50s 72ms partial (0 times) max=220350 actual=220350 realtime
+    Wake lock *job*r/com.iku.backgroundlab/.job.TestJobService realtime
+    Wake lock *launch* realtime
+    Wake lock *job*r/#TestWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService realtime
+    Wake lock NotificationManagerService:post:com.iku.backgroundlab: 1s 282ms partial (5 times) max=267 actual=1313, 1s 313ms background partial (5 times) max=267 realtime
+    Job #TestWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: 149ms realtime (5 times)
+    Job #RetryWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: 55ms realtime (2 times)
+    Job com.iku.backgroundlab/.job.TestJobService: 21ms realtime (5 times)
+    Job Completions #TestWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: successful_finish(5x)
+    Job Completions #RetryWorker#@androidx.work.systemjobscheduler@com.iku.backgroundlab/androidx.work.impl.background.systemjob.SystemJobService: successful_finish(2x)
+    Job Completions com.iku.backgroundlab/.job.TestJobService: successful_finish(5x)
+    Foreground activities: 15m 58s 319ms realtime (0 times) (running)
+    Foreground services: 3m 48s 45ms realtime (1 times)
+      Wakeup alarm *walarm*:com.iku.backgroundlab/.alarm.AlarmReceiver: 5 times

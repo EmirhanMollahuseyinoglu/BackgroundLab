@@ -1,0 +1,2 @@
+11-22 20:10:48.861 25752 25772 I TestRunner: started: getAll_enYeniKayitEnUstte(com.iku.backgroundlab.TaskLogDaoTest)
+11-22 20:10:48.874 25752 25772 I TestRunner: finished: getAll_enYeniKayitEnUstte(com.iku.backgroundlab.TaskLogDaoTest)

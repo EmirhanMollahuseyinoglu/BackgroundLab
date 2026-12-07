@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="10" failures="0" errors="0" skipped="0" time="0.49" timestamp="2026-11-22T20:10:50" hostname="localhost">
+  <testsuite name="com.iku.backgroundlab.TaskLogDaoTest" tests="5" failures="0" errors="0" skipped="0" time="0.06" timestamp="2026-11-22T20:10:50" hostname="localhost">
+    <properties>
+      <property name="device" value="Medium_Phone(AVD) - 17" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="insert_kayitEklenirVeOkunur" classname="com.iku.backgroundlab.TaskLogDaoTest" time="0.023" />
+    <testcase name="insert_dozeTestiAlanlariSaklanir" classname="com.iku.backgroundlab.TaskLogDaoTest" time="0.002" />
+    <testcase name="getAll_enYeniKayitEnUstte" classname="com.iku.backgroundlab.TaskLogDaoTest" time="0.002" />
+    <testcase name="deleteAll_tumKayitlarSilinir" classname="com.iku.backgroundlab.TaskLogDaoTest" time="0.002" />
+    <testcase name="insertOnce_ayniAnahtarIkinciKezEklenmez" classname="com.iku.backgroundlab.TaskLogDaoTest" time="0.031" />
+  </testsuite>
+  <testsuite name="com.iku.backgroundlab.WorkerTest" tests="5" failures="0" errors="0" skipped="0" time="0.192" timestamp="2026-11-22T20:10:50" hostname="localhost">
+    <properties>
+      <property name="device" value="Medium_Phone(AVD) - 17" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="retryWorker_ilkDenemede_retryDoner" classname="com.iku.backgroundlab.WorkerTest" time="0.027" />
+    <testcase name="gecikmeliIs_sureDolmadanCalismaz" classname="com.iku.backgroundlab.WorkerTest" time="0.08" />
+    <testcase name="idempotentWorker_anahtarYoksa_failureDoner" classname="com.iku.backgroundlab.WorkerTest" time="0.028" />
+    <testcase name="kisitliIs_kisitSaglanincaCalisir" classname="com.iku.backgroundlab.WorkerTest" time="0.027" />
+    <testcase name="retryWorker_ucuncuDenemede_basariliOlur" classname="com.iku.backgroundlab.WorkerTest" time="0.03" />
+  </testsuite>
+</testsuites>

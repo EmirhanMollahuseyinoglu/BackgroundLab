@@ -1,0 +1,2 @@
+11-22 20:10:48.876 25752 25772 I TestRunner: started: deleteAll_tumKayitlarSilinir(com.iku.backgroundlab.TaskLogDaoTest)
+11-22 20:10:48.888 25752 25772 I TestRunner: finished: deleteAll_tumKayitlarSilinir(com.iku.backgroundlab.TaskLogDaoTest)
